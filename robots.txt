@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Sitemap: https://abhiramunni.github.io/mosaickit/sitemap.xml
+
+
+
