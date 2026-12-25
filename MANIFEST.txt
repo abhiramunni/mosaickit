@@ -1,0 +1,7 @@
+MosaicKit file manifest
+index.html — the whole app
+mosaickit-hero.webp — hero photograph (AI-generated)
+mosaickit-flatlay.webp — tools flat-lay (AI-generated)
+qa-test.js — headless jsdom QA (47 assertions)
+README.md — project readme
+Plus favicon, 404, robots, sitemap and short topic notes.
